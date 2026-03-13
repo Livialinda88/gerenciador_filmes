@@ -1,0 +1,36 @@
+### TESTE
+GET http://localhost:3000/
+
+###
+
+### LISTAR USUARIOS
+GET http://localhost:3000/usuarios
+
+###
+
+### CRIAR USUARIO
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+"nome":"Ana",
+"senha":"123"
+}
+
+###
+
+### LISTAR FILMES
+GET http://localhost:3000/filmes
+
+###
+
+### CRIAR FILME
+POST http://localhost:3000/filmes
+Content-Type: application/json
+
+{
+"titulo":"Batman",
+"genero":"ação",
+"ano_lancamento":2022,
+"diretor":"Matt Reeves"
+}
