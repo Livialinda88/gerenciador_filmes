@@ -1,18 +1,13 @@
 {
   "name": "gerenciador_filmes",
   "version": "1.0.0",
-  "main": "server.js",
   "type": "module",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node --watch server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
-    "fastify": "^5.8.2",
-    "pg": "^8.20.0"
+    "fastify": "^4.26.2",
+    "pg": "^8.11.3"
   }
 }

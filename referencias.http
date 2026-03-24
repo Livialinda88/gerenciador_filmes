@@ -1,36 +1,41 @@
-### TESTE
 GET http://localhost:3000/
 
 ###
-
-### LISTAR USUARIOS
 GET http://localhost:3000/usuarios
 
 ###
-
-### CRIAR USUARIO
 POST http://localhost:3000/usuarios
 Content-Type: application/json
 
 {
-"nome":"Ana",
-"senha":"123"
+  "nome": "Livia",
+  "senha": "123"
 }
 
-###
-
-### LISTAR FILMES
+### 
 GET http://localhost:3000/filmes
 
 ###
-
-### CRIAR FILME
 POST http://localhost:3000/filmes
 Content-Type: application/json
 
 {
-"titulo":"Batman",
-"genero":"ação",
-"ano_lancamento":2022,
-"diretor":"Matt Reeves"
+  "titulo": "O Batman",
+  "genero": "Ação",
+  "ano_lancamento": 2022,
+  "diretor": "Matt Reeves"
 }
+
+###
+PUT http://localhost:3000/filmes/1
+Content-Type: application/json
+
+{
+  "titulo": "Batman: O Cavaleiro das Trevas",
+  "genero": "Ação",
+  "ano_lancamento": 2008,
+  "diretor": "Christopher Nolan"
+}
+
+###
+DELETE http://localhost:3000/filmes/1
