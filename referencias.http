@@ -1,41 +1,46 @@
-GET http://localhost:3000/
-
-###
-GET http://localhost:3000/usuarios
-
-###
-POST http://localhost:3000/usuarios
+### 1. CADASTRAR USUÁRIO (RF07)
+POST http://localhost:3000/usuarios/cadastro
 Content-Type: application/json
 
 {
   "nome": "Livia",
+  "email": "livia@estudante.com",
   "senha": "123"
 }
 
-### 
-GET http://localhost:3000/filmes
-
-###
-POST http://localhost:3000/filmes
+### 2. FAZER LOGIN (RF07)
+POST http://localhost:3000/usuarios/login
 Content-Type: application/json
 
 {
-  "titulo": "O Batman",
-  "genero": "Ação",
-  "ano_lancamento": 2022,
-  "diretor": "Matt Reeves"
+  "email": "livia@estudante.com",
+  "senha": "123"
 }
 
-###
-PUT http://localhost:3000/filmes/1
+### 3. CRIAR CHAMADO (RF01 e RF04)
+POST http://localhost:3000/chamados
 Content-Type: application/json
 
 {
-  "titulo": "Batman: O Cavaleiro das Trevas",
-  "genero": "Ação",
-  "ano_lancamento": 2008,
-  "diretor": "Christopher Nolan"
+  "titulo": "Monitor Quebrado",
+  "descricao": "A tela nao liga mais",
+  "responsavel_id": 1
 }
 
-###
-DELETE http://localhost:3000/filmes/1
+### 4. BUSCAR POR RESPONSÁVEL (RF02)
+GET http://localhost:3000/chamados?responsavel_id=1
+
+### 5. BUSCAR POR ID (RF03)
+GET http://localhost:3000/chamados/1
+
+### 6. EDITAR CHAMADO (RF06)
+PUT http://localhost:3000/chamados/1
+Content-Type: application/json
+
+{
+  "titulo": "Monitor Quebrado - URGENTE",
+  "descricao": "Trocar por um monitor reserva"
+}
+
+### 7. DELETAR CHAMADO (RF05)
+DELETE http://localhost:3000/chamados/1
